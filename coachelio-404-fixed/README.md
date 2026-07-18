@@ -31,5 +31,15 @@ npm run dev
 npm run build
 ```
 
+## 👀 Prévisualisation du build
+```bash
+npm run preview
+```
+
+## 🔍 Linting
+```bash
+npm run lint
+```
+
 ---
 Développé avec ❤️ par l'équipe CoachELIO
